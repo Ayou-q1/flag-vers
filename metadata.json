@@ -1,0 +1,8 @@
+{
+  "name": "FLAGVERSE",
+  "description": "Interactive Flag Football Fantasy Arena, Match Center, Playmaker Challenges, Community Polls & IFAF Insights Demo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

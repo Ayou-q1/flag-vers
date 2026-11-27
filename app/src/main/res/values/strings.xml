@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">FLAGVERSE</string>
+    <string name="demo_disclaimer">Illustrative Demo Data • Sample Athletes &amp; Simulated Match Feeds</string>
+    <string name="hero_badge">IFAF WORLD SERIES • DEMO PLATFORM</string>
+    <string name="hero_title">FLAGVERSE</string>
+    <string name="hero_subtitle">Global 5v5 Flag Football Fantasy, Live Match Center, Tactical Playmaker &amp; Executive Insights</string>
+    <string name="cta_enter_arena">ENTER THE ARENA</string>
+    <string name="nav_home">Universe</string>
+    <string name="nav_arena">Arena</string>
+    <string name="nav_matches">Matches</string>
+    <string name="nav_playmaker">Playmaker</string>
+    <string name="nav_community">Community</string>
+    <string name="cd_hero_stadium">Flag Football night stadium action banner</string>
+    <string name="cd_athlete_portrait">Athlete studio portrait</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_close">Close</string>
+</resources>
